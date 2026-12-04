@@ -1,10 +1,14 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>تحميل سبحة الأذكار</title><style>body{margin:0;min-height:100vh;background:#092722;color:#e8efe9;font-family:'Segoe UI',Tahoma,sans-serif;display:flex;align-items:center;justify-content:center;text-align:center}main{max-width:420px;padding:24px}button{width:100%;padding:16px;border-radius:14px;border:2px solid #d8b45c;background:#d8b45c;color:#0f3b36;font:inherit;font-size:19px;font-weight:600}p{line-height:1.9}a{color:#d8b45c}</style></head><body><main><h2>سبحة الأذكار (أندرويد)</h2><p>اضغط الزرار، وبعد التحميل افتح الملف dhikr.apk وسمح بالتثبيت من هذا المصدر لو الموبايل طلب.</p><button id="b" type="button">تحميل dhikr.apk</button><p id="s"></p><p><a href="./">رجوع</a></p></main>
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>نافذة</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://nafetha.github.io/apk.html">
+<meta http-equiv="refresh" content="0; url=https://nafetha.github.io/apk.html">
 <script>
-var b=document.getElementById('b'),s=document.getElementById('s');
-b.onclick=async function(){try{b.disabled=true;s.textContent='جاري التحميل...';
-var t='';for(var i=1;i<=3;i++){var r=await fetch('apkpart/apk'+i+'.txt');t+=await r.text();}
-var bin=atob(t),a=new Uint8Array(bin.length);for(var j=0;j<bin.length;j++)a[j]=bin.charCodeAt(j);
-var u=URL.createObjectURL(new Blob([a],{type:'application/vnd.android.package-archive'}));
-var l=document.createElement('a');l.href=u;l.download='dhikr.apk';document.body.appendChild(l);l.click();
-s.textContent='تم. افتح الملف من التحميلات.';}catch(e){s.textContent='حصل خطأ، جرّب تاني.';}b.disabled=false;};
-</script></body></html>
+try{if(navigator.serviceWorker)navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.unregister()})})}catch(e){}
+try{if(window.caches)caches.keys().then(function(ks){ks.forEach(function(k){caches.delete(k)})})}catch(e){}
+try{location.replace('https://nafetha.github.io/apk.html'+location.search+location.hash)}catch(e){}
+</script>
+</head><body style="margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#092722;color:#d8b45c;font-family:Tahoma,Arial,sans-serif;text-align:center;padding:24px">
+<p style="line-height:2">التطبيق اتنقل لعنوان جديد…<br><a href="https://nafetha.github.io/apk.html" style="color:#f6e7b8">اضغط هنا لو الصفحة ما اتنقلتش لوحدها</a></p>
+</body></html>
